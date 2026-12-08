@@ -2,7 +2,7 @@
   "servers": [
     {
       "name": "HomeServer",
-      "address": "http://192.168.123.3:6969"
+      "address": "https://anisette.160606.xyz:4433"
     }
   ]
 }
